@@ -22,6 +22,7 @@ You can find my CV here: [CV_peiwen](../assets/CV_peiwen.pdf).
 - Causal Inference
 
 # Presentations
+- ISEM-Seminar, International School of Economics and Management, Capital University of Economics and Business, 2026.12.
 - Statistics Seminar, School of Statistics, Beijing Normal University, 2026.11.
 - The 11th Meeting of Young Econometricans in Asia-Pacific Regions, Hangzhou, 2026.10.
 - The 3rd Joint Conference on Statistics and Data Science in China, Hangzhou, 2025.07.
